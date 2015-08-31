@@ -43,15 +43,15 @@ Download the latest release at [Web Test Client Releases](https://github.com/cro
 
 ### Three Test Types
 ![three test types](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/004.png)
-* **JavaScript tests:** JavaScript tests use W3C's test framework known as testharness.js
-* **Reference tests:** A refer test is a test that compares the visual output of one file (the test case) with the output of one or more other files (the references)
-* **Manual tests:** All tests which need check the result manually
+* **JavaScript Tests:** JavaScript tests use W3C's test framework known as testharness.js
+* **Reference Tests:** A refer test is a test that compares the visual output of one file (the test case) with the output of one or more other files (the references)
+* **Manual Tests:** All tests which need check the result manually
 
 # Advanced Options
 ![advanced options](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/005.jpg)
-* **Run tests in iframe:** Selected default, the test will be tested in frame. User can unselect 'Run tests in iframe', then test will be tested on the new open window
-* **Timeout multiplier:** The case will be marked as "BLOCK" if test time of the case over the "timeout multiplier" x 20000 ms
-* **Dump JSON (debug):** The bottom of page will show the raw results json if it be selected
+* **Run tests in "iframe":** Selected default, the test will be tested in frame. User can unselect 'Run tests in iframe', then test will be tested on the new open window
+* **Timeout Multiplier:** The case will be marked as "BLOCK" if test time of the case over the "timeout multiplier" x 20000 ms
+* **Dump JSON(debug):** The bottom of page will show the raw results json if it be selected
 
 # Others
 * "About" section shows the information of service, tests version and help details.
