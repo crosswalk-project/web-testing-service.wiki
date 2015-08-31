@@ -17,7 +17,7 @@ The Web Testing Service hosts comprehensive web test suites and supports users t
 * The "Download JSON results" button will appear when the tests are completed, you can download the test results with JSON format 
 
 # Download Web Testing Service Client
-* Android []
+Download the latest release at [Web Test Client Releases](https://github.com/crosswalk-project/web-testing-service/releases)
 
 # Features
 * Based on W3C Web Testing Service runner
