@@ -49,7 +49,7 @@ Download the latest release at [Web Test Client Releases](https://github.com/cro
 
 # Advanced Options
 ![advanced options](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/005.jpg)
-* **Run tests in "iframe":** Selected default, the test will be tested in frame. User can unselect 'Run tests in iframe', then test will be tested on the new open window
+* **Run Tests in "iframe":** Selected default, the test will be tested in frame. User can unselect 'Run tests in iframe', then test will be tested on the new open window
 * **Timeout Multiplier:** The case will be marked as "BLOCK" if test time of the case over the "timeout multiplier" x 20000 ms
 * **Dump JSON(debug):** The bottom of page will show the raw results json if it be selected
 
