@@ -16,7 +16,7 @@ The Web Testing Service hosts comprehensive web test suites and supports users t
 * Click "Run" button to run the tests
 * The "Download JSON results" button will appear when the tests are completed, you can download the test results with JSON format 
 
-# Download Web Testing Service Client
+# Download
 Download the latest release at [Web Test Client Releases](https://github.com/crosswalk-project/web-testing-service/releases)
 
 # Features
