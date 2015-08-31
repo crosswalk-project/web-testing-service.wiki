@@ -61,4 +61,5 @@ Download the latest release at [Web Test Client Releases](https://github.com/cro
 * "Pause" button will pause the testing, the user also can resume the testing after click the "Resume" button
 * In particular, after running all auto tests, the runner will start to run refer tests, and a reference test harness will appear, the user can click the buttons to show test file or refer test file, and input the test result by clicking "Pass"/"Fail"/"Block" buttons after comparing the test file and reference test file
 * The manual tests will be loaded at the last, the manual harness will popup just like the reference test harness
+
 ![execution steps](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/007.png)
