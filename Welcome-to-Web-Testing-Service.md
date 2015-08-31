@@ -1,5 +1,5 @@
-# Overview
-**[Web Testing Service](http://wts.crosswalk-project.org): how well does your browser or web runtime support web standard?**
+# Web Testing Service
+**How well does your browser or web runtime support web standard?**
 
 In the recent years, more and more universal browser benchmark test tools are developed for browsers, especially to test browser with following approaches: HTML5 supports, loading speeds, DOM performances, graphic performances and JavaScript benchmarks. But how well does your browser or web runtime support web standard on cross platforms like PC, smartphone or tablet, even on IoT devices? What's the detailed web API your browser doesn't support align to specification? Any visualized test cases for CSS? Is there any other web API test cases besides W3C specifications?
 
