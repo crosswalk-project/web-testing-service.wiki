@@ -35,13 +35,13 @@ Download the latest release at [Web Test Client Releases](https://github.com/cro
 * "Share Mode" web test client application to run as application to test Crosswalk runtime library. 
 
 # More Options
-## Tests Selection
+### Tests Selection
 ![tests selection image](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/002.png)
 
-## Tests Searching
+### Tests Searching
 ![tests searching image](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/003.png)
 
-## Three Test Types
+### Three Test Types
 ![three test types](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/004.png)
 * JavaScript tests: JavaScript tests use W3C's test framework known as testharness.js
 * Reference tests: A refer test is a test that compares the visual output of one file (the test case) with the output of one or more other files (the references)
@@ -49,9 +49,9 @@ Download the latest release at [Web Test Client Releases](https://github.com/cro
 
 # Advanced Options
 ![advanced options](https://github.com/crosswalk-project/web-testing-service/blob/master/resources/images/005.jpg)
-* Run tests in iframe: Selected default, the test will be tested in frame. User can unselect 'Run tests in iframe', then test will be tested on the new open window
-* Timeout multiplier: The case will be marked as "BLOCK" if test time of the case over the "timeout multiplier" x 20000 ms
-* Dump JSON (debug): The bottom of page will show the raw results json if it be selected
+* ** Run tests in iframe:** Selected default, the test will be tested in frame. User can unselect 'Run tests in iframe', then test will be tested on the new open window
+* **Timeout multiplier:** The case will be marked as "BLOCK" if test time of the case over the "timeout multiplier" x 20000 ms
+* **Dump JSON (debug):** The bottom of page will show the raw results json if it be selected
 
 # Others
 * "About" section shows the information of service, tests version and help details.
