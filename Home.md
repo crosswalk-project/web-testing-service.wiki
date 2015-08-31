@@ -1,13 +1,9 @@
 # Overview
-
-## [Web Testing Service](http://wts.crosswalk-project.org): how well does your browser or web runtime support web standard?
-
+**[Web Testing Service](http://wts.crosswalk-project.org): how well does your browser or web runtime support web standard?**
 
 In the recent years, more and more universal browser benchmark test tools are developed for browsers, especially to test browser with following approaches: HTML5 supports, loading speeds, DOM performances, graphic performances and JavaScript benchmarks. But how well does your browser or web runtime support web standard on cross platforms like PC, smartphone or tablet, even on IoT devices? What's the detailed web API your browser doesn't support align to specification? Any visualized test cases for CSS? Is there any other web API test cases besides W3C specifications?
 
-
-## Web Testing Service, your best choice today!
-
+**Web Testing Service, your best choice today!**
 
 The Web Testing Service hosts comprehensive web test suites and supports users to run them online through browsers or web runtimes. It also provides web socket server and some test media content in the backend. What you can feel directly in your tests is a friendly web page to customize tests, control testing, and show test results. 
 
@@ -21,7 +17,7 @@ The Web Testing Service hosts comprehensive web test suites and supports users t
 * The "Download JSON results" button will appear when the tests are completed, you can download the test results with JSON format 
 
 # Download Web Testing Service Client
-## Android []
+* Android []
 
 # Features
 * Based on W3C Web Testing Service runner
