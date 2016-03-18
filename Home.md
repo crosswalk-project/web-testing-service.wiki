@@ -21,7 +21,7 @@ Download the latest release at [Web Test Client Releases](https://github.com/cro
 
 # Features
 * Based on W3C Web Testing Service runner
-* Python backend HTTP server and test streams
+* Python backend HTTP/HTTPS/Web Socket/WebSocket Secure server and test streams
 * Tests specifications selection
 * Tests specifications searching
 * Run tests in new window or "iframe"
