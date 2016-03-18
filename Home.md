@@ -7,7 +7,7 @@ In the recent years, more and more universal browser benchmark test tools are de
 
 The Web Testing Service hosts comprehensive web test suites and supports users to run them online through browsers or web runtimes. It also provides web socket server and some test media content in the backend. What you can feel directly in your tests is a friendly web page to customize tests, control testing, and show test results. 
 
-![WTS ARCH](https://github.com/crosswalk-project/web-testing-service/blob/master/wts/resources/images/001.png)
+![WTS ARCH](https://github.com/crosswalk-project/web-testing-service/blob/master/wts/resources/images/001.jpg)
 
 # Get Started
 
